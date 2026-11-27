@@ -1,0 +1,53 @@
+﻿<Window x:Class="Lab_rab_Каримова.С._ПМФ_КТАД_31_24_Часть1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab_rab_Каримова.С._ПМФ_КТАД_31_24_Часть1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Label Grid.Row="0" Grid.Column="0" Content="Фамилия:" VerticalAlignment="Center"/>
+            <TextBox x:Name="TextBoxSurname" Grid.Row="0" Grid.Column="1" Margin="5"
+             PreviewTextInput="TextBoxSurname_PreviewTextInput"/>
+
+            <!-- Поле ввода: Оклад -->
+            <Label Grid.Row="1" Grid.Column="0" Content="Оклад (руб.):" VerticalAlignment="Center"/>
+            <TextBox x:Name="TextBoxSalary" Grid.Row="1" Grid.Column="1" Margin="5"
+             PreviewTextInput="TextBoxSalary_PreviewTextInput"
+             PreviewKeyDown="TextBoxSalary_PreviewKeyDown"/>
+
+            <Label Grid.Row="2" Grid.Column="0" Content="Год поступления:" VerticalAlignment="Center"/>
+            <TextBox x:Name="TextBoxHireYear" Grid.Row="2" Grid.Column="1" Margin="5"
+             PreviewTextInput="TextBoxHireYear_PreviewTextInput"
+             PreviewKeyDown="TextBoxHireYear_PreviewKeyDown"/>
+
+            <!-- Кнопки -->
+            <Button x:Name="ButtonExperience" Grid.Row="3" Grid.Column="1" Margin="5"
+            Content="Вычислить стаж" Click="ButtonExperience_Click"/>
+
+            <Button x:Name="ButtonDays" Grid.Row="4" Grid.Column="1" Margin="5"
+            Content="Сколько дней прошло с года поступления"
+            Click="ButtonDays_Click"/>
+
+            <!-- Вывод результата -->
+            <Label Grid.Row="5" Grid.Column="0" Content="Результат:" VerticalAlignment="Center"/>
+            <TextBlock x:Name="TextBlockResult" Grid.Row="5" Grid.Column="1" Margin="5"
+               VerticalAlignment="Center" FontWeight="Bold" Foreground="DarkBlue"
+               TextWrapping="Wrap"/>
+
+        </Grid>
+</Window>
